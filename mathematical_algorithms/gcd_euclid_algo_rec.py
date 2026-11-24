@@ -1,4 +1,4 @@
-# using euclid's algorithm
+# using euclid's algorithm and recursion
 def findgcd(x,y):
     if x>y:
         x,y=y,x
